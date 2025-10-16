@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ML Heroes Booru</title>
+    <link rel="stylesheet" href="hero.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo"><img src="g/900px-MPL_Indonesia_2025_allmode.png" width="35" alt="Mobile Legends Logo"></div>
+        <nav class="nav-menu">
+            <a href="#">HOME</a>
+            <a href="hero.html" class="active">HERO</a>
+            <a href="#">TOURNAMENT</a>
+            <a href="#">FANART</a>
+        </nav>
+        <div class="hamburger">&#9776;</div>
+    </header>
+
+    <div class="main-container">
+        <aside class="sidebar">
+            <h3>Filter</h3>
+            <div class="search-container">
+            <input type="text" id="search-input" class="search-bar" placeholder="Cari hero...">
+        </div>
+            <div class="filter-group">
+                <h4>Role</h4>
+                <!-- ========================================================= -->
+                <!-- DITAMBAHKAN: IKON DI SETIAP LABEL ROLE -->
+                <!-- ========================================================= -->
+                <label><input type="checkbox" name="role" value="Tank"> <img src="g/Tank_Icon.png" alt="Tank" class="filter-icon"> Tank</label>
+                <label><input type="checkbox" name="role" value="Fighter"> <img src="g/Fighter_Icon.png" alt="Fighter" class="filter-icon"> Fighter</label>
+                <label><input type="checkbox" name="role" value="Assassin"> <img src="g/Assassin_Icon.png" alt="Assassin" class="filter-icon"> Assassin</label>
+                <label><input type="checkbox" name="role" value="Mage"> <img src="g/Mage_Icon.png" alt="Mage" class="filter-icon"> Mage</label>
+                <label><input type="checkbox" name="role" value="Marksman"> <img src="g/Marksman_Icon.png" alt="Marksman" class="filter-icon"> Marksman</label>
+                <label><input type="checkbox" name="role" value="Support"> <img src="g/Support_Icon.png" alt="Support" class="filter-icon"> Support</label>
+            </div>
+            
+            <div class="filter-group">
+                <h4>Lane</h4>
+                <!-- ========================================================= -->
+                <!-- DITAMBAHKAN: IKON DI SETIAP LABEL LANE -->
+                <!-- ========================================================= -->
+                <label><input type="checkbox" name="lane" value="Gold Lane"> <img src="g/gold lane.png" alt="Gold Lane" class="filter-icon"> Gold Lane</label>
+                <label><input type="checkbox" name="lane" value="Mid Lane"> <img src="g/mid lane.png" alt="Mid Lane" class="filter-icon"> Mid Lane</label>
+                <label><input type="checkbox" name="lane" value="EXP Lane"> <img src="g/Exp Lane.png" alt="EXP Lane" class="filter-icon"> EXP Lane</label>
+                <label><input type="checkbox" name="lane" value="Roam"> <img src="g/roam.png" alt="Roam" class="filter-icon"> Roam</label>
+                <label><input type="checkbox" name="lane" value="Jungle"> <img src="g/jungle.png" alt="Jungle" class="filter-icon"> Jungle</label>
+            </div>
+        </aside>
+
+        <main class="content-area">
+            <div id="hero-grid" class="hero-grid">
+                
+                <!-- Hero 1: Layla -->
+                <a href="layla.html" 
+                   class="hero-card-link" 
+                   data-role="Marksman" 
+                   data-lane="Gold Lane">
+                    <div class="hero-card">
+                        <img src="g/layla.webp" alt="Layla">
+                        <h4>Layla</h4>
+                        <div class="hero-info">
+                            <span>Marksman</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Hero 2: Tigreal -->
+                <a href="tigreal.html" 
+                   class="hero-card-link" 
+                   data-role="Tank" 
+                   data-lane="Roam">
+                    <div class="hero-card">
+                        <img src="g/Tigreal.png" alt="Tigreal">
+                        <h4>Tigreal</h4>
+                        <div class="hero-info">
+                            <span>Tank</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Hero 3: Saber -->
+                <a href="saber.html" 
+                   class="hero-card-link" 
+                   data-role="Assassin" 
+                   data-lane="Jungle,Roam">
+                    <div class="hero-card">
+                        <img src="g/Saber.png" alt="Saber">
+                        <h4>Saber</h4>
+                        <div class="hero-info">
+                            <span>Assassin</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Hero 4: Eudora -->
+                <a href="eudora.html" 
+                   class="hero-card-link" 
+                   data-role="Mage" 
+                   data-lane="Mid Lane">
+                    <div class="hero-card">
+                        <img src="g/Eudora.png" alt="Eudora">
+                        <h4>Eudora</h4>
+                        <div class="hero-info">
+                            <span>Mage</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Hero 5: Cici -->
+                <a href="cici.html" 
+                   class="hero-card-link" 
+                   data-role="Fighter"
+                   data-lane="EXP Lane">
+                    <div class="hero-card">
+                        <img src="g/Cici.png" alt="Cici">
+                        <h4>Cici</h4>
+                        <div class="hero-info">
+                            <span>Fighter</span>
+                        </div>
+                    </div>
+                </a>
+                <a href="rafaela.html" 
+                   class="hero-card-link" 
+                   data-role="Support" 
+                   data-lane="Roam">
+                    <div class="hero-card">
+                        <img src="g/Rafaela.png" alt="Rafaela">
+                        <h4>Rafaela</h4>
+                        <div class="hero-info">
+                            <span>Support</span>
+                        </div>
+                    </div>
+                </a>
+
+
+            </div>
+        </main>
+    </div>
+
+    <!-- JAVASCRIPT (TIDAK ADA PERUBAHAN) -->
+    <script>
+        const heroGrid = document.getElementById('hero-grid');
+        const searchInput = document.getElementById('search-input');
+        const filterCheckboxes = document.querySelectorAll('.sidebar input[type="checkbox"]');
+        const allHeroCards = document.querySelectorAll('.hero-card-link');
+
+        function applyFilters() {
+            const searchTerm = searchInput.value.toLowerCase();
+            const selectedRoles = Array.from(document.querySelectorAll('input[name="role"]:checked')).map(cb => cb.value);
+            const selectedLanes = Array.from(document.querySelectorAll('input[name="lane"]:checked')).map(cb => cb.value);
+
+            allHeroCards.forEach(card => {
+                const heroName = card.querySelector('h4').textContent.toLowerCase();
+                const matchesSearch = heroName.includes(searchTerm);
+                const cardRoles = card.dataset.role.split(',').map(r => r.trim());
+                const cardLanes = card.dataset.lane.split(',').map(l => l.trim());
+
+                const matchesRole = selectedRoles.length === 0 || selectedRoles.some(role => cardRoles.includes(role));
+                const matchesLane = selectedLanes.length === 0 || selectedLanes.some(lane => cardLanes.includes(lane));
+                
+                if (matchesSearch && matchesRole && matchesLane) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        searchInput.addEventListener('input', applyFilters)
+
+        filterCheckboxes.forEach(checkbox => {
+            checkbox.addEventListener('change', applyFilters);
+        });
+
+    </script>
+</body>
+</html>

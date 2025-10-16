@@ -1,0 +1,241 @@
+/* --- General Styles & Theme --- */
+:root {
+    --bg-primary: #1a1a1b;
+    --bg-secondary: #212223;
+    --bg-tertiary: #2a2b2d;
+    --text-primary: #d7cfc7;
+    --text-secondary: #8b8680;
+    --accent-blue: #4a9eff;
+    --accent-blue-hover: #6ba9ff;
+    --border-color: #343536;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: bebas;
+    src: url(BebasNeue-Regular.ttf);
+}
+@font-face {
+    font-family: trajan;
+    src: url(TrajanPro-Regular.ttf);
+}
+/* --- Body & Font (Diubah) --- */
+body {
+    margin: 0;
+    font-family: 'Bebas'; /* Menggunakan font baru */
+    background: linear-gradient(to right, #0f0c29, #302b63, #24243e); /* Menggunakan background baru */
+    color: var(--text-primary);
+    line-height: 1.6;
+    padding-top: 10px;
+}
+
+a {
+    color: var(--accent-blue);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: var(--accent-blue-hover);
+    text-decoration: underline;
+}
+
+/* --- Header Baru --- */
+.navbar {
+    position: fixed;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #001f4d; /* Warna dari kode baru */
+    padding: 15px 30px; /* Padding sedikit disesuaikan */
+    color: white;
+    font-family: trajan;
+    opacity: 90%; /* Sedikit lebih tinggi untuk keterbacaan */
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.nav-menu {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #00ffff; /* Warna hover dari kode baru */
+    font-size: 20px;
+    padding: 5px;
+}
+
+.nav-menu .active {
+    border-bottom: 2px solid #00ffff; /* Warna aktif dari kode baru */
+}
+
+.hamburger {
+    font-size: 24px;
+    cursor: pointer;
+    padding-right: 50px;
+}
+
+/* --- Main Layout (Disesuaikan) --- */
+.main-container {
+    display: flex;
+    /* Tambahkan margin-top untuk mendorong konten ke bawah header */
+    margin-top: 80px; 
+    min-height: calc(100vh - 80px - 60px); /* Sesuaikan tinggi */
+}   
+
+.search-bar {
+    width: 100%;
+    padding:8px 12px;
+    background-color: var(--bg-tertiary);
+    border:1px solid var(--border-color);
+    border-radius: 5px;
+    color:var(--text-primary);
+    font-family: bebas;
+    font-size:1em;
+    margin-bottom: 20px;
+}
+
+/* --- Sidebar --- */
+.sidebar {
+    width: 250px;
+    background-color: var(--bg-secondary);
+    padding: 20px;
+    border-right: 1px solid var(--border-color);
+    flex-shrink: 0;
+}
+
+.sidebar h3 {
+    margin-bottom: 15px;
+    font-size: 1.1em;
+    color: var(--text-primary);
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 5px;
+}
+
+.filter-group {
+    margin-bottom: 25px;
+}
+
+.filter-group h4 {
+    margin-bottom: 10px;
+    font-size: 1em;
+    color: var(--text-primary);
+}
+
+/* --- PERUBAHAN: Gaya Label untuk Menampung Ikon --- */
+.filter-group label {
+    display: flex; /* Gunakan flexbox untuk perataan */
+    align-items: center; /* Sejajarkan item secara vertikal di tengah */
+    margin-bottom: 8px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: background-color 0.2s, color 0.2s; /* Tambahkan transisi */
+    padding: 4px; /* Beri sedikit padding agar area klik lebih besar */
+    border-radius: 4px;
+    gap: 10px;
+}
+
+.filter-group label:hover {
+    background-color: var(--bg-tertiary);
+}
+
+.filter-group input[type="checkbox"] {
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+/* --- DITAMBAHKAN: Gaya untuk Ikon Filter --- */
+.filter-icon {
+    width: 18px;
+    height: 18px;
+    margin-right: 10px; /* Jarak antara ikon dan teks */
+    border-radius: 3px; /* Sedikit melengkung jika diperlukan */
+}
+
+/* --- Hero Grid --- */
+.content-area {
+    flex-grow: 1;
+    padding: 20px;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+/* Gaya untuk link yang membungkus kartu */
+.hero-card-link {
+    text-decoration: none; /* Hapus garis bawah */
+    color: inherit;       /* Warisi warna teks */
+    display: flex; /* Membantu tata letak */
+}
+
+.hero-card {
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    padding: 10px;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+    height: 100%;
+    width: 100%; /* Pastikan kartu mengisi link */
+}
+
+.hero-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    border-color: var(--accent-blue);
+}
+
+/* ... (sisa CSS tetap sama) ... */
+
+.hero-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    background-color: var(--bg-tertiary);
+}
+
+.hero-card h4 {
+    font-size: 1em;
+    margin-bottom: 5px;
+}
+
+.hero-card .hero-info {
+    font-size: 0.8em;
+    color: var(--text-secondary);
+}
+
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+    .hamburger {
+        display: block; /* Tampilkan hamburger menu */
+    }
+    .nav-menu {
+        display: none; /* Sembunyikan menu utama */
+    }
+    .sidebar {
+        display: none; /* Sembunyikan sidebar di mobile */
+    }
+    .hero-grid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    }
+}

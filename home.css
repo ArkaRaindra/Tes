@@ -1,0 +1,475 @@
+/* --- Salin semua CSS yang Anda berikan di sini --- */
+/* --- General Styles & Theme --- */
+:root {
+    --bg-primary: #1a1a1b;
+    --bg-secondary: #212223;
+    --bg-tertiary: #2a2b2d;
+    --text-primary: #d7cfc7;
+    --text-secondary: #8b8680;
+    --accent-blue: #4a9eff;
+    --accent-blue-hover: #6ba9ff;
+    --border-color: #343536;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: bebas;
+    src: url(BebasNeue-Regular.ttf);
+}
+@font-face {
+    font-family: trajan;
+    src: url(TrajanPro-Regular.ttf);
+}
+
+body {
+    margin: 0;
+    font-family: 'Bebas';
+    background: linear-gradient(to right, #0f0c29, #302b63, #24243e);
+    color: var(--text-primary);
+    line-height: 1.6;
+    padding-top: 10px;
+}
+
+/* --- Header --- */
+.navbar {
+    position: fixed;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #001f4d;
+    padding: 15px 30px;
+    color: white;
+    font-family: trajan;
+    opacity: 90%;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.nav-menu {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #00ffff;
+    font-size: 20px;
+    padding: 5px;
+}
+
+.nav-menu .active {
+    border-bottom: 2px solid #00ffff;
+}
+
+.hamburger {
+    font-size: 24px;
+    cursor: pointer;
+    padding-right: 50px;
+}
+
+/* --- Main Layout --- */
+.main-container {
+    display: flex;
+    margin-top: 80px;
+    min-height: calc(100vh - 80px - 60px);
+}
+
+/* --- Sidebar --- */
+.sidebar {
+    width: 250px;
+    background-color: var(--bg-secondary);
+    padding: 20px;
+    border-right: 1px solid var(--border-color);
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar h3 {
+    margin-bottom: 15px;
+    font-size: 1.5em;
+    color: var(--text-primary);
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 5px;
+    text-align: center;
+}
+
+.sidebar p {
+    font-family: 'Bebas';
+    font-size: 1.2em;
+    color: var(--text-secondary);
+}
+
+.filter-group {
+    margin-bottom: 25px;
+}
+
+.filter-group h4 {
+    margin-bottom: 10px;
+    font-size: 1em;
+    color: var(--text-primary);
+}
+
+.lane-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.lane-icon {
+    display: flex;
+    width: 40px;
+    height: 40px;
+    background-color:  var(--bg-tertiary);
+    border-radius: 5px;
+    border: 1px solid var(--border-color);
+    padding: 2px;
+}
+
+.back-button {
+    display: block;
+    text-align: center;
+    padding: 10px;
+    background-color: var(--bg-tertiary);
+    border-radius: 5px;
+    color: var(--text-primary);
+    text-decoration: none;
+    font-family: 'Bebas';
+    font-size: 1.1em;
+    transition: background-color 0.3s, color 0.3s;
+    margin-top: auto; /* Dorong ke bawah */
+}
+
+.back-button:hover {
+    background-color: var(--accent-blue);
+    color: white;
+    text-decoration: none;
+}
+
+/* --- Sidebar Detail Sections (EMBLEMS, ITEMS, SPELLS) --- */
+.sidebar-section {
+    margin-bottom: 20px;
+}
+
+.sidebar-section h4 {
+    font-size: 1.1em;
+    color: var(--text-primary);
+    margin-bottom: 10px;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 5px;
+}
+
+.emblems-list, .items-list, .spells-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.items-list img {
+    max-width: 28px;
+    max-height: 28px;
+}
+
+.emblems-list img, .items-list img, .spells-list img {
+    width: 40px;
+    height: 40px;
+    background-color: var(--bg-tertiary);
+    border-radius: 5px;
+    border: 1px solid var(--border-color);
+    padding: 3px;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.emblems-list img:hover, .items-list img:hover, .spells-list img:hover {
+    transform: scale(1.1);
+    border-color: var(--accent-blue);
+}
+
+.items-list {
+    justify-content: flex-start; /* Sejajarkan item ke kiri */
+}
+
+.spells-list {
+    justify-content: center; /* Sejajarkan spell ke tengah */;
+    gap: 20px;
+}
+
+.spells-list img{
+    min-width: 50px;
+    min-height: 50px;
+}
+
+.desc p{
+    padding-top: 20px;
+    color: white;
+    font-family: trajan;
+    font-size: 15px;
+}
+
+/* --- Content Area & Character Card --- */
+.content-area {
+    flex-grow: 1;
+    padding: 20px;
+}
+
+.character-card {
+    display: flex;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+    min-height: 500px;
+    background-image: url(g/output-onlinepngtools.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.character-image {
+    flex: 1;
+    background-image: url('g/layla_the_aspirant_4k_full_body_png__free_download_by_newjer53_df0f6ml-fullview.png');
+    background-size: cover;
+    background-position: top center;
+    min-height: 500px;
+}
+
+.character-info {
+    flex: 2;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.character-info h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+    color: #ffffff;
+    font-family: bebas;
+    border-bottom: 2px solid var(--accent-blue);
+    padding-bottom: 10px;
+}
+
+.tabs {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex-grow: 1;
+}
+
+.tab {
+    padding: 10px 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 5px;
+    font-size: 30px;
+    font-family: bebas;
+    max-width: 500px;
+}
+
+.tab2 {
+    max-width: 300px;
+    text-align: center;
+    border-radius: 5px;
+    font-size: 30px;
+    font-family: bebas;
+    max-width: 500px;
+}
+
+.skills img {
+    width: 64px;
+    margin: 10px;
+    cursor: pointer;
+    transition: transform 0.2s;
+    background-color: rgba(255,255,255,0.1);
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.skills img:hover {
+    transform: scale(1.1);
+}
+
+.skillsdesc {
+    margin-top: 20px;
+    background: rgba(0,0,0,0.3);
+    padding: 15px;
+    border-radius: 5px;
+    flex-grow: 1;
+}
+
+.skill-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+#skill-name {
+    font-family: 'Bebas';
+    font-size: 24px;
+    color: var(--text-primary);
+}
+
+#skill-label, #skill-label2 {
+    background-color: #00BFFF;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-size: 0.8em;
+    font-family: bebas;
+}
+
+#skill-text {
+    font-family: akshar;
+    font-size: 16px;
+    color: #e0e0e0;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+    .hamburger { display: block; }
+    .nav-menu { display: none; }
+    .sidebar { display: none; }
+    .character-card { flex-direction: column; }
+    .character-image { min-height: 300px; }
+}
+
+
+/* ========================================================= */
+/* TAMBAHAN STYLE KHUSUS UNTUK HALAMAN HOME (index.html) */
+/* ========================================================= */
+
+/* --- Hero Banner --- */
+.hero-banner {
+    width: 100%;
+    height: 70vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)), url('g/NEW\ LOGO\ MOBILE\ LEGENDS\ BANG\ BANG\ 2024.png') no-repeat center center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+    margin-bottom: 40px;
+    border-radius: 0 0 20px 20px;
+}
+
+.hero-banner h1 {
+    font-family: 'bebas';
+    font-size: 6em; 
+    text-shadow: 3px 3px 10px rgba(0,0,0,0.7);
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.hero-banner p {
+    font-family: 'trajan';
+    font-size: 1.8em;
+    color: #f0f0f0;
+    max-width: 600px;
+}
+
+.cta-button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 40px;
+    background-color: var(--accent-blue);
+    color: white;
+    text-decoration: none;
+    font-family: 'bebas';
+    font-size: 1.5em;
+    border-radius: 50px; /* Tombol berbentuk kapsul */
+    transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 4px 15px rgba(74, 158, 255, 0.4);
+}
+
+.cta-button:hover {
+    background-color: var(--accent-blue-hover);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(74, 158, 255, 0.6);
+    text-decoration: none;
+    color: white;
+}
+
+/* --- Hero Grid (Style Danbooru) --- */
+.section-title {
+    font-family: 'bebas';
+    font-size: 2.5em;
+    text-align: center;
+    margin-bottom: 40px;
+    color: var(--text-primary);
+}
+
+.hero-grid-container {
+    display: grid;
+    /* Grid responsif, otomatis menyesuaikan jumlah kolom */
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.hero-grid-card {
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.hero-grid-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    border-color: var(--accent-blue);
+}
+
+.hero-grid-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover; /* Memastikan gambar memenuhi kartu tanpa distorsi */
+    display: block;
+}
+
+.hero-grid-card .card-content {
+    padding: 15px;
+}
+
+.hero-grid-card .card-content h3 {
+    font-family: 'bebas';
+    font-size: 1.8em;
+    margin: 0 0 5px 0;
+    color: var(--text-primary);
+}
+
+.hero-grid-card .card-content p {
+    font-family: 'trajan';
+    font-size: 1em;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+/* Hapus sidebar di halaman home untuk layout penuh */
+.main-container.home-layout {
+    display: block; /* Ubah dari flex ke block */
+}
+
+.main-container.home-layout .sidebar {
+    display: none; /* Sembunyikan sidebar */
+}
+
+.main-container.home-layout .content-area {
+    width: 100%; /* Buat content area penuh */
+    padding: 0; /* Hapus padding default */
+}

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layla</title>
+    <link rel="stylesheet" href="layla.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo"><img src="g/900px-MPL_Indonesia_2025_allmode.png" width="35" alt="Mobile Legends Logo"></div>
+        <nav class="nav-menu">
+            <a href="index.php">HOME</a>
+            <a href="hero.php" class="active">HERO</a>
+            <a href="#">TOURNAMENT</a>
+            <a href="#">FANART</a>
+        </nav>
+        <div class="hamburger">&#9776;</div>
+    </header>
+
+    <div class="main-container">
+        <!-- Sidebar untuk Informasi Hero -->
+        <aside class="sidebar">
+            <h3>LAYLA</h3>
+            <div class="filter-group">
+                <h4>Role</h4>
+                <p>Marksman</p>
+            </div>
+            <div class="filter-group">
+                <h4>Lane</h4>
+                <div class=""lane-info>
+                <p>Gold Lane</p>
+                <img src="g/gold lane.png" class="lane-icon">
+                </div>
+            </div>
+            <div class="filter-group">
+                <h4>Speciality</h4>
+                <p>Burst / Damage</p>
+            </div>
+
+            <!-- ========================================================= -->
+            <!-- BAGIAN BARU: EMBLEMS, ITEMS, SPELLS -->
+            <!-- ========================================================= -->
+            <div class="sidebar-section">
+                <h4>Emblems</h4>
+                <div class="emblems-list">
+                    <!-- Ganti dengan gambar emblem asli -->
+                    <img src="g/Custom_Marksman_Emblem.png" alt="Marksman Emblem">
+                    <img src="g/Fatal.png" alt="Custom Emblem">
+                    <img src="g/Bargain_Hunter.png" alt="Custom Emblem">
+                    <img src="g/Quantum_Charge.png" alt="Custom Emblem">
+
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <h4>Items</h4>
+                <div class="items-list">
+                    <!-- Ganti dengan gambar item asli -->
+                    <img src="g/Swift_Boots.png" alt="Item 1">
+                    <img src="g/Malefic_Gun.png" alt="Item 2">
+                    <img src="g/Windtalker.png" alt="Item 3">
+                    <img src="g/Berserker's_Fury.png" alt="Item 4">
+                    <img src="g/Wind_of_Nature.png" alt="Item 5">
+                    <img src="g/Blade_of_Despair.png" alt="Item 6">
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <h4>Spells</h4>
+                <div class="spells-list">
+                    <!-- Ganti dengan gambar spell asli -->
+                    <img src="g/Flicker.png" alt="Flicker">
+                    <img src="g/Inspire.png" alt="Inspiration">
+                </div>
+            </div>
+            
+            <div class="filter-group">
+                <a href="hero.php" class="back-button">&lt; Kembali ke Daftar </a>
+            </div>
+        </aside>
+
+        <!-- Area Konten Utama untuk Detail Hero -->
+        <main class="content-area">
+            <div class="character-card">
+                <div class="character-image"></div>
+                <div class="character-info">
+                    <h1>Layla</h1>
+                    <div class="tabs">
+                        <div class="tab">Miss Hikari</div>
+                        <div class="tab2">Skills</div>
+                        <div class="skills">
+                            <img src="g/pasif.png" alt="Malefic Gun" onclick="showSkill('Malefic Gun', 'Menembakkan peluru energi yang meningkatkan damage seiring jarak.', 'Buff')">
+                            <img src="g/skill1.png" alt="Malefic Bomb" onclick="showSkill('Malefic Bomb', 'Menembakkan proyektil yang meledak dan memberikan damage area.','Burst Damage','Buff')">
+                            <img src="g/skill2.png" alt="Void Projectile" onclick="showSkill('Void Projectile', 'Menembakkan energi ke depan, memberikan damage dan memperlambat musuh.','CC','AoE')">
+                            <img src="g/skill3.png" alt="Destruction Rush" onclick="showSkill('Destruction Rush', 'Menembakkan laser besar yang menghancurkan musuh di jalurnya.','Burst Damage','Buff')">
+                        </div>
+                        <div class="skillsdesc">
+                            <div class="skill-header">
+                                <h3 id="skill-name"></h3>
+                                <span id="skill-label"></span>
+                                <span id="skill-label2"></span>
+                            </div>
+                            <p id="skill-text">Klik ikon skill untuk melihat deskripsi.</p>
+                        </div>
+                        <div class="desc">
+                    <p>"The most important member of Eruditio Rangers, nicknamed the Shining Star"</p>
+                </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        function showSkill(name, description, label, label2 = '') { // Tambahkan nilai default untuk label2
+            document.getElementById("skill-name").textContent = name;
+            document.getElementById("skill-text").textContent = description;
+            document.getElementById("skill-label").textContent = label;
+            document.getElementById("skill-label2").textContent = label2;
+        }
+    </script>
+</body>
+</html>
